@@ -8,7 +8,8 @@ MY TOOLS
 Interactive fill in the blank flashcards (a link to each tool, one line on why it should help)
 Storytelling podcast the goes into the definition of each term
 DID IT WORK?         (bottom, your own words)
-  How I used it:
-  Did it fix the problem? How do I know:
+  How I used it: Listening to the podcasts. Reviewed over the slideshow and then tried each of the fill in the blanks on the site
+  Did it fix the problem? How do I know: I probably will not know until the day of the final. But I will try to use this site when studying for my 
+  Econ final. 
   Tested by (classmate's first name), and what I changed:
   What I decided vs what AI built:
