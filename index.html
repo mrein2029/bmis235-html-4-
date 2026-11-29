@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BMIS 235 | My Study Tools</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#edf5f3;color:#183331;font:1rem/1.6 system-ui,sans-serif}
+main{max-width:48rem;margin:auto;padding:2rem 1rem}
+header{background:#104840;color:white;padding:1.5rem;border-radius:1rem}
+h1,h2,h3{line-height:1.2}
+header p,h1{margin:.25rem 0}
+section{margin-block:1rem;padding:1.25rem;background:white;border:1px solid #cbdad7;border-radius:.75rem}
+a{color:#075e55}
+button,input{font:inherit;padding:.5rem .75rem}
+input{width:100%;max-width:25rem;margin-block:.5rem;border:1px solid #53706b;border-radius:.4rem}
+button{border:1px solid #075e55;border-radius:.4rem;background:#075e55;color:white;cursor:pointer}
+button:disabled{opacity:.65;cursor:default}
+.actions{display:flex;flex-wrap:wrap;gap:.5rem}
+:focus-visible{outline:3px solid #a04e14;outline-offset:3px}
+.feedback{min-height:1.6em}
+</style>
+<main>
+<header><p>BMIS 235</p><h1>My Study Tools</h1></header>
+<section>
+<h2>The Problem</h2>
+<p><strong>What I struggle with.</strong> I have trouble remembering what I learn in class, especially in Microeconomics and Accounting. In Microeconomics, there are a lot of terms and formulas to memorize. In Accounting, I sometimes think I understand a concept until I try to apply it to a new problem and realize I need more practice.</p>
+<p><strong>How I know it’s real.</strong> I study terms and concepts outside of class and get extra help when I’m confused. During tests, I still have trouble remembering what I studied, and that affects my grades.</p>
+<p><strong>What “fixed” looks like.</strong> I can use different study methods to recall terms and formulas, apply them to practice problems, and still remember them several days later.</p>
+</section>
+<section>
+<h2>My Tools</h2>
+<ul>
+<li><a href="#economics">Economics</a> and <a href="#accounting">Accounting</a> fill-in-the-blank flashcards help me practice recalling terms and formulas before I see the answer.</li>
+<li><a href="#podcast">Economics podcast</a> and <a href="#accounting-podcast">Accounting podcast</a> connect each definition to a situation I can picture during a test.</li>
+</ul>
+</section>
+<section id="economics">
+<h2>Economics</h2>
+
+<div class="flashcards" data-subject="economics" id="flashcards">
+<h3>Fill-in-the-Blank Flashcards</h3>
+<p class="progress"></p>
+<form>
+<label for="economics-answer"></label><br>
+<input id="economics-answer" autocomplete="off" required>
+<div class="actions">
+<button type="submit">Check answer</button>
+<button type="button" class="reveal">Show answer</button>
+<button type="button" class="next">Next card</button>
+</div>
+</form>
+<p class="feedback" role="status"></p>
+</div>
+<div id="podcast">
+<h3>Storytelling Podcast</h3>
+<p><strong>Maya at the Flower Market</strong></p>
+<audio controls preload="none" src="economics.mp3">Read the episode transcript below.</audio>
+<details><summary>Read the transcript</summary>
+<p>On Saturday morning, Maya takes a shift at a flower stall. Many sellers offer identical bouquets, shoppers can compare every posted price, and sellers can freely enter or exit the market. This is perfect competition. Each stall is too small to influence the market price. Maya is a price taker. The market price is ten dollars, so the stall faces a horizontal demand curve at ten dollars.</p>
+<p>Maya is deciding how many bouquets to sell. Total revenue is price times quantity. If she sells four bouquets for ten dollars each, total revenue is forty dollars. Total cost is thirty-six dollars. Economic profit is total revenue minus total cost, so she earns four dollars. Economic cost includes opportunity costs.</p>
+<p>Should Maya make a fifth bouquet? Marginal revenue is the change in total revenue divided by the change in quantity. The fifth bouquet brings in ten more dollars. For a price-taking firm, marginal revenue equals price. Marginal cost is the change in total cost divided by the change in quantity. The fifth bouquet raises total cost from thirty-six to forty-seven dollars, so its marginal cost is eleven dollars.</p>
+<p>The fifth bouquet costs more to make than it brings in, so Maya stops at four. The optimal output rule is to expand while marginal revenue exceeds marginal cost. On a smooth cost curve, the interior profit-maximizing point is where marginal revenue equals rising marginal cost. For Maya, that means price equals marginal cost. With whole bouquets, she stops before making the unit that would lower profit.</p>
+<p>Average total cost is total cost divided by quantity. At four bouquets, thirty-six divided by four is nine dollars per bouquet. Another way to find economic profit is to subtract average total cost from price, then multiply by quantity. Ten minus nine, times four, gives four dollars. The break-even price is the minimum average total cost. At that price, the best output earns zero economic profit.</p>
+<p>Now imagine the market price falls. Average variable cost is variable cost divided by quantity. Maya can keep producing at a short-run loss if the price covers average variable cost at her best output. If price falls below minimum average variable cost, she temporarily shuts down. Some fixed costs still have to be paid. Exit means leaving the market permanently.</p>
+<p>The stall’s short-run supply curve follows its rising marginal cost curve above minimum average variable cost. Add up what all the sellers supply at the same price to get market supply. If a hundred identical tree farms each supply fifty trees, they supply five thousand trees together.</p>
+<p>In the long run, firms have time to enter or exit. Profit attracts new sellers, and losses encourage sellers to leave. With free entry and exit, this process pushes economic profit to zero in long-run competitive equilibrium. The long-run industry supply curve shows how much the market supplies after firms have had time to make those changes.</p>
+</details>
+</div>
+</section>
+<section id="accounting">
+<h2>Accounting</h2>
+<h3>Personal Finance Essentials</h3>
+<ul>
+<li><strong>Insurance.</strong> A premium keeps your policy active. A deductible is the amount you generally pay before the plan starts sharing certain costs. A copay is a fixed charge, and coinsurance is a percentage.</li>
+<li><strong>Credit.</strong> Credit utilization = reported balance ÷ credit limit × 100%. Payment history and credit inquiries can also affect credit scores.</li>
+<li><strong>Compound interest.</strong> With daily compounding and no new transactions, ending balance = principal × (1 + APR ÷ 365)<sup>days</sup>, with APR written as a decimal. Interest equals ending balance minus principal.</li>
+<li><strong>Savings and loans.</strong> An emergency fund covers unexpected expenses. An employer match adds money to eligible retirement contributions. Direct Unsubsidized Loans accrue interest from disbursement.</li>
+</ul>
+<div class="flashcards" data-subject="accounting" id="accounting-flashcards">
+<h3>Fill-in-the-Blank Flashcards</h3>
+<p class="progress"></p>
+<form>
+<label for="accounting-answer"></label><br>
+<input id="accounting-answer" autocomplete="off" required>
+<div class="actions">
+<button type="submit">Check answer</button>
+<button type="button" class="reveal">Show answer</button>
+<button type="button" class="next">Next card</button>
+</div>
+</form>
+<p class="feedback" role="status"></p>
+</div>
+<div id="accounting-podcast">
+<h3>Storytelling Podcast</h3>
+<p><strong>Maya Checks the Books</strong></p>
+<audio controls preload="none" src="accounting.mp3">Read the episode transcript below.</audio>
+<details><summary>Read the transcript</summary>
+<p>After the flower market closes, Maya checks the books at her campus café. The café has a thousand dollars in cash and eight hundred dollars in equipment. These are assets, resources the business owns or controls. A three-hundred-dollar unpaid supplier bill is a liability. Assets equal liabilities plus equity, so Maya subtracts three hundred from eighteen hundred to get fifteen hundred dollars in equity.</p>
+<p>At home, Maya opens her health insurance statement. The premium is what she pays to keep the policy active. The deductible is what she generally pays for covered care before the plan starts sharing those costs. A copay is a fixed charge, such as twenty dollars for a visit. Coinsurance is a percentage of a covered bill. If her coinsurance is twenty percent on an allowed charge of a hundred dollars, her share is twenty dollars.</p>
+<p>Next, she checks her credit card. The card has a five-hundred-dollar limit and a fifty-dollar reported balance. Credit utilization is balance divided by credit limit, times one hundred. Fifty divided by five hundred, times one hundred, gives ten percent. Payment history and credit inquiries can also affect her credit score.</p>
+<p>A P R stands for annual percentage rate. On a card that compounds daily, the daily periodic rate is roughly the annual rate divided by three hundred sixty-five. Compound interest is interest calculated on the principal and on interest already added to it. For a simple example with no new transactions, take the starting balance and multiply it by one plus the daily rate, raised to the number of days. Subtract the starting balance to find the interest.</p>
+<p>Maya sets money aside in an emergency fund for unexpected expenses. Her employer also offers a retirement match, which means the employer adds money based on how much she contributes, up to the plan’s limit. Finally, Maya compares student loans. For an eligible direct subsidized loan, the government generally pays the interest while she attends school at least half-time. Interest on a direct unsubsidized loan starts accruing when the money is disbursed.</p>
+</details>
+</div>
+</section>
+<section>
+<h2>Did It Work?</h2>
+<p>Fill in your reflection in your own words after testing.</p>
+<p><strong>How I used it.</strong> [Describe when and how you used each tool.]</p>
+<p><strong>Did it fix the problem? How do I know?</strong> [Describe what you remembered right away and what you could still recall later.]</p>
+<p><strong>Tested by and what I changed.</strong> [Give your classmate’s first name, their feedback, and the change you made.]</p>
+<p><strong>What I decided vs. what AI built.</strong> [Describe the choices you made and the parts AI built.]</p>
+</section>
+</main>
+<script>
+const economicsCards = [
+  ["Microeconomics · A market with many buyers and sellers, identical products, full information, and free entry and exit is called _____.", "perfect competition"],
+  ["Microeconomics · A firm that accepts the market price as given is a _____.", "price taker"],
+  ["Microeconomics · A perfectly competitive firm’s demand curve is _____ at the market price.", "horizontal"],
+  ["Microeconomics · Total revenue equals price multiplied by _____.", "quantity"],
+  ["Microeconomics · Economic profit equals total revenue minus _____.", "total cost"],
+  ["Microeconomics · Marginal revenue equals the change in total revenue divided by the change in _____.", "quantity"],
+  ["Microeconomics · Marginal cost equals the change in _____ divided by the change in quantity.", "total cost"],
+  ["Microeconomics · For a perfectly competitive firm, marginal revenue equals the market _____.", "price"],
+  ["Microeconomics · At the interior profit-maximizing output, marginal revenue equals _____.", "marginal cost"],
+  ["Microeconomics · Average total cost equals total cost divided by _____.", "quantity"],
+  ["Microeconomics · Average variable cost equals _____ divided by quantity.", "variable cost"],
+  ["Microeconomics · Economic profit also equals (price − average total cost) × _____.", "quantity"],
+  ["Microeconomics · The break-even price equals the minimum _____.", "average total cost"],
+  ["Microeconomics · In the short run, a firm shuts down if price is below the minimum _____.", "average variable cost"],
+  ["Microeconomics · Temporarily stopping production is a shutdown. Permanently leaving the market is _____.", "exit"],
+  ["Microeconomics · Above minimum average variable cost, a firm’s short-run supply curve follows its rising _____ curve.", "marginal cost"],
+  ["Microeconomics · If 100 identical farms each supply 50 trees, short-run market supply is _____ trees. Enter a number.", "5000"],
+  ["Microeconomics · In long-run competitive equilibrium with free entry and exit, economic profit is _____.", "zero"],
+  ["Microeconomics · Since MR = P in perfect competition, the interior output rule P = _____ uses the same condition as MR = MC.", "marginal cost"],
+  ["Microeconomics · The _____ supply curve shows how quantity supplied changes with price after firms have time to enter or exit.", "long run industry"],
+];
+const accountingCards = [
+  ["Accounting · Resources a business owns or controls, such as cash and equipment, are called _____.", "assets"],
+  ["Accounting · Amounts a business owes, such as unpaid supplier bills, are called _____.", "liabilities"],
+  ["Accounting · Complete the accounting equation. Assets = liabilities + _____.", "equity"],
+  ["The amount paid to keep an insurance policy active is the _____.", "premium"],
+  ["The amount you generally pay for covered care before insurance starts sharing those costs is the _____.", "deductible"],
+  ["A fixed amount you pay for a covered service is a _____.", "copay"],
+  ["Your percentage share of a covered charge is called _____.", "coinsurance"],
+  ["Credit utilization is reported balance divided by _____, times 100.", "credit limit"],
+  ["A $50 reported balance on a card with a $500 limit gives _____ percent credit utilization.", "10"],
+  ["APR stands for _____.", "annual percentage rate"],
+  ["With 365 days in the calculation, the daily periodic rate is approximately APR divided by _____.", "365"],
+  ["For daily compounding with no new transactions, ending balance = principal × (1 + daily rate) raised to the number of _____.", "days"],
+  ["Interest calculated on principal and previously added interest is called _____.", "compound interest"],
+  ["Savings set aside for unexpected expenses are called an _____.", "emergency fund"],
+  ["When a company adds to your retirement account based on your own contribution, that is an _____.", "employer match"],
+  ["A federal Direct _____ loan starts accruing interest when the funds are disbursed.", "unsubsidized"]
+];
+const aliases = {
+  "quantity": ["q", "quantity sold", "quantity of output"],
+  "total cost": ["tc", "total costs"],
+  "marginal cost": ["mc"],
+  "average total cost": ["atc", "average cost", "ac"],
+  "average variable cost": ["avc"],
+  "variable cost": ["vc", "variable costs", "total variable cost", "tvc"],
+  "zero": ["0"],
+  "copay": ["co pay", "copayment", "co payment"],
+  "coinsurance": ["co insurance"],
+  "10": ["10%", "10 percent"]
+};
+
+function initializeFlashcards(container, cards) {
+  const form = container.querySelector("form");
+  const answer = form.querySelector("input");
+  const prompt = form.querySelector("label");
+  const progress = container.querySelector(".progress");
+  const feedback = container.querySelector(".feedback");
+  let index = 0;
+
+  function displayCard() {
+    progress.textContent = "Card " + (index + 1) + " of " + cards.length;
+    prompt.textContent = cards[index][0];
+    answer.value = "";
+    feedback.textContent = "";
+  }
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const guess = answer.value.trim().toLowerCase()
+      .replace(/[-‐‑–]/g, " ")
+      .replace(/(?<=\d),(?=\d)/g, "")
+      .replace(/\s+/g, " ");
+    const expected = cards[index][1];
+    feedback.textContent = guess === expected || aliases[expected]?.includes(guess)
+      ? "Correct!"
+      : "Try again, or choose Show answer.";
+  });
+
+  container.querySelector(".reveal").addEventListener("click", () => {
+    feedback.textContent = "Answer: " + cards[index][1] + ".";
+  });
+
+  container.querySelector(".next").addEventListener("click", () => {
+    index = (index + 1) % cards.length;
+    displayCard();
+    answer.focus();
+  });
+
+  displayCard();
+}
+
+initializeFlashcards(document.querySelector("#flashcards"), economicsCards);
+initializeFlashcards(document.querySelector("#accounting-flashcards"), accountingCards);
+</script>
+</html>
