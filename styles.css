@@ -13,7 +13,7 @@
 }
 
 .blk-faq summary {
-  color: var(--berry);
+  color: var(--ink);
   font-weight: 700;
   cursor: pointer;
 }
