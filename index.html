@@ -3,23 +3,37 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BMIS 235 | My Study Tools</title>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&amp;family=Pacifico&amp;display=swap">
+<link rel="stylesheet" href="styles.css?v=2">
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#edf5f3;color:#183331;font:1rem/1.6 system-ui,sans-serif}
-main{max-width:48rem;margin:auto;padding:2rem 1rem}
-header{background:#104840;color:white;padding:1.5rem;border-radius:1rem}
-h1,h2,h3{line-height:1.2}
-header p,h1{margin:.25rem 0}
-section{margin-block:1rem;padding:1.25rem;background:white;border:1px solid #cbdad7;border-radius:.75rem}
-a{color:#075e55}
-button,input{font:inherit;padding:.5rem .75rem}
-input{width:100%;max-width:25rem;margin-block:.5rem;border:1px solid #53706b;border-radius:.4rem}
-button{border:1px solid #075e55;border-radius:.4rem;background:#075e55;color:white;cursor:pointer}
-button:disabled{opacity:.65;cursor:default}
-.actions{display:flex;flex-wrap:wrap;gap:.5rem}
-:focus-visible{outline:3px solid #a04e14;outline-offset:3px}
-.feedback{min-height:1.6em}
+:root {
+  --pink: #f9dce9;
+  --pink-hover: #f5c9dd;
+  --blue: #eaf5ff;
+  --blue-border: #c1d9ed;
+  --ink: #29243a;
+  --berry: #732c53;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--blue); color: var(--ink); font: 1rem/1.6 Calibri, "Carlito", sans-serif; }
+main { max-width: 48rem; margin: auto; padding: 2rem 1rem; }
+header { background: var(--pink); color: var(--berry); padding: 1.5rem; border-radius: 1rem; }
+h1, h2, h3 { line-height: 1.2; }
+header p, h1 { margin: .25rem 0; }
+h1 { font: 400 clamp(2.25rem, 7vw, 3.65rem)/1.25 "Pacifico", "Segoe Script", cursive; }
+section { margin-block: 1rem; padding: 1.25rem; background: white; border: 1px solid var(--blue-border); border-radius: .75rem; }
+.flashcards { padding: 1rem; background: var(--blue); border: 1px solid var(--blue-border); border-radius: .625rem; }
+.flashcards h3 { margin-top: 0; }
+a { color: var(--berry); }
+button, input { font: inherit; padding: .5rem .75rem; }
+input { width: 100%; max-width: 25rem; margin-block: .5rem; border: 1px solid #65758c; border-radius: .4rem; }
+button { border: 1px solid #a86486; border-radius: .4rem; background: var(--pink); color: var(--berry); cursor: pointer; }
+button:hover { background: var(--pink-hover); }
+button:disabled { opacity: .65; cursor: default; }
+.actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+:focus-visible { outline: 3px solid var(--berry); outline-offset: 3px; }
+.feedback { min-height: 1.6em; margin-bottom: 0; }
+audio { max-width: 100%; }
 </style>
 <main>
 <header><p>BMIS 235</p><h1>My Study Tools</h1></header>
