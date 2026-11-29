@@ -1,0 +1,23 @@
+/* Questions and answers block from the HTML-4 Block Library. */
+.blk-faq {
+  max-width: 38rem;
+  margin: 1.5rem 0;
+}
+
+.blk-faq details {
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.625rem;
+  border: 1px solid #cbdad7;
+  border-radius: 0.625rem;
+  background-color: #edf5f3;
+}
+
+.blk-faq summary {
+  color: #104840;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.blk-faq p {
+  margin: 0.625rem 0 0;
+}
